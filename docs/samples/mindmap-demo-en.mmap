@@ -1,0 +1,735 @@
+{
+  "format": "mindmap",
+  "version": 1,
+  "name": "mindmap-demo-en.mmap",
+  "title": "MindMap",
+  "activeSheet": 0,
+  "settings": {
+    "lineStyle": "elbow",
+    "theme": "classic",
+    "rainbow": true,
+    "showMarkers": true,
+    "showLabels": true,
+    "bg": "white",
+    "lineWidth": 2,
+    "radius": 10,
+    "fontSize": 13
+  },
+  "sheets": [
+    {
+      "id": "sheet-mxpv3rxl-36",
+      "title": "Sheet 1",
+      "skeleton": "logic-right",
+      "root": {
+        "id": "t-mxpv3rxl-35",
+        "title": "MindMap",
+        "children": [
+          {
+            "id": "t-mxpv3rxl-24",
+            "title": "Core features",
+            "children": [
+              {
+                "id": "t-mxpv3rxl-1o",
+                "title": "Open & save",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-1m",
+                    "title": ".xmind dual parser + rebuilt write-back",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  },
+                  {
+                    "id": "t-mxpv3rxl-1n",
+                    "title": ".mmap native format; cross-format Save As",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "symbol-yes"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-1r",
+                "title": "Editing & layouts",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-1p",
+                    "title": "Tab / Enter / F2 shortcuts, 80 undo steps",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  },
+                  {
+                    "id": "t-mxpv3rxl-1q",
+                    "title": "5 structures · elbow / curve / straight lines",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "task-done"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-1u",
+                "title": "Style & appearance",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-1s",
+                    "title": "4 color themes · rainbow inheritance",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  },
+                  {
+                    "id": "t-mxpv3rxl-1t",
+                    "title": "Light / dark UI, per-topic style overrides",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "star-blue"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-1x",
+                "title": "Markers · labels · notes",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-1v",
+                    "title": "54 built-in markers + custom labels",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  },
+                  {
+                    "id": "t-mxpv3rxl-1w",
+                    "title": "Notes for every topic",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "priority-1",
+                  "flag-red"
+                ],
+                "labels": [
+                  "Popular"
+                ],
+                "note": "Markers cover 6 groups: priority / task / flag / star / people / symbol. Labels are free text and notes live in the design panel.",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-20",
+                "title": "Export",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-1y",
+                    "title": "PNG 1x / 2x / 3x offscreen redraw",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  },
+                  {
+                    "id": "t-mxpv3rxl-1z",
+                    "title": "Excel: one column per level + tree merge",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [],
+                "labels": [
+                  "Export"
+                ],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-23",
+                "title": "AI & languages",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-21",
+                    "title": "Text ↔ mind map (OpenAI-compatible, optional)",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  },
+                  {
+                    "id": "t-mxpv3rxl-22",
+                    "title": "8 UI languages, Simplified Chinese default",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [],
+                "labels": [
+                  "Optional"
+                ],
+                "note": "",
+                "style": {},
+                "extra": {}
+              }
+            ],
+            "collapsed": false,
+            "markers": [
+              "priority-1"
+            ],
+            "labels": [
+              "Features"
+            ],
+            "note": "Runs in any modern browser and on Windows desktop. Open .xmind / .mmap, edit, switch layouts and themes, then export.",
+            "style": {},
+            "extra": {}
+          },
+          {
+            "id": "t-mxpv3rxl-2k",
+            "title": "Notes & limits",
+            "children": [
+              {
+                "id": "t-mxpv3rxl-26",
+                "title": ".xmind write-back is rebuilt",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-25",
+                    "title": "Back up important files first",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [
+                      "star-red"
+                    ],
+                    "labels": [
+                      "Must read"
+                    ],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "symbol-attention"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-28",
+                "title": "Advanced content is not fully kept",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-27",
+                    "title": "Detached topics, summaries, relationships…",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "symbol-wrong"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2a",
+                "title": "New / Open replaces current map",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-29",
+                    "title": "Press Ctrl+S to save first",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [
+                      "Must read"
+                    ],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "symbol-attention"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2c",
+                "title": "Not supported yet",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2b",
+                    "title": "Drag-to-reparent, multi-select, search",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [
+                      "symbol-minus"
+                    ],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2e",
+                "title": "Notes stay off the canvas",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2d",
+                    "title": "Not included in PNG / Excel export",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2h",
+                "title": "Desktop limits",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2f",
+                    "title": "File association: current Windows user only",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  },
+                  {
+                    "id": "t-mxpv3rxl-2g",
+                    "title": "Single-instance forwarding not implemented yet",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "symbol-info"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2j",
+                "title": "AI needs your own key",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2i",
+                    "title": "Offline: local features still work",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              }
+            ],
+            "collapsed": false,
+            "markers": [
+              "flag-orange",
+              "symbol-attention"
+            ],
+            "labels": [
+              "Cautions"
+            ],
+            "note": "Save a copy before trying layouts, themes and export; XMind write-back is not lossless editing.",
+            "style": {},
+            "extra": {}
+          },
+          {
+            "id": "t-mxpv3rxl-2z",
+            "title": "Why MindMap",
+            "children": [
+              {
+                "id": "t-mxpv3rxl-2m",
+                "title": "Zero runtime dependencies",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2l",
+                    "title": "Pure front-end rendering, layout and ZIP",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "symbol-plus"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2o",
+                "title": "Local-first",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2n",
+                    "title": "Data stays on device, no network or upload",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "symbol-lock"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2q",
+                "title": "Small & fast",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2p",
+                    "title": "Single Windows exe, about 9 MB",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "symbol-clock"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2s",
+                "title": "Two run modes",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2r",
+                    "title": "Tauri 2 desktop shell + any modern browser",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2u",
+                "title": "No third-party export libs",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2t",
+                    "title": "Offscreen PNG · layered Excel",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2w",
+                "title": "Simple to use",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2v",
+                    "title": "Open to PNG export in ≤ 5 clicks",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [
+                  "task-done"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-2y",
+                "title": "Friendly UI",
+                "children": [
+                  {
+                    "id": "t-mxpv3rxl-2x",
+                    "title": "8 languages · light/dark · responsive",
+                    "children": [],
+                    "collapsed": false,
+                    "markers": [],
+                    "labels": [],
+                    "note": "",
+                    "style": {},
+                    "extra": {}
+                  }
+                ],
+                "collapsed": false,
+                "markers": [],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              }
+            ],
+            "collapsed": false,
+            "markers": [
+              "star-green"
+            ],
+            "labels": [
+              "Advantages"
+            ],
+            "note": "Compared with XMind: no license fee, no account, no cloud dependency; files and data stay in your hands.",
+            "style": {},
+            "extra": {}
+          },
+          {
+            "id": "t-mxpv3rxl-34",
+            "title": "Use cases",
+            "children": [
+              {
+                "id": "t-mxpv3rxl-30",
+                "title": "Meeting notes & action items",
+                "children": [],
+                "collapsed": false,
+                "markers": [
+                  "flag-blue"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-31",
+                "title": "Project breakdown & planning",
+                "children": [],
+                "collapsed": false,
+                "markers": [
+                  "task-start"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-32",
+                "title": "Reading notes & knowledge base",
+                "children": [],
+                "collapsed": false,
+                "markers": [
+                  "star-purple"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              },
+              {
+                "id": "t-mxpv3rxl-33",
+                "title": "Option comparison & brainstorming",
+                "children": [],
+                "collapsed": false,
+                "markers": [
+                  "people-blue"
+                ],
+                "labels": [],
+                "note": "",
+                "style": {},
+                "extra": {}
+              }
+            ],
+            "collapsed": false,
+            "markers": [
+              "people-green"
+            ],
+            "labels": [
+              "Scenarios"
+            ],
+            "note": "",
+            "style": {},
+            "extra": {}
+          }
+        ],
+        "collapsed": false,
+        "markers": [
+          "star-yellow"
+        ],
+        "labels": [
+          "Local-first",
+          "Zero deps"
+        ],
+        "note": "Zero-runtime-dependency XMind-style mind map editor: multi-sheet, markers and labels, themes, PNG / Excel export and optional AI, with all data kept on your machine.\nTip: open docs/samples/mindmap-demo-en.mmap or .xmind to view this map.",
+        "style": {},
+        "extra": {}
+      }
+    }
+  ]
+}

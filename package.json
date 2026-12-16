@@ -1,0 +1,12 @@
+{
+  "name": "mindmap",
+  "version": "1.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "description": "Local-first lightweight XMind-style mind map editor",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/import.test.mjs tests/layout.test.mjs tests/export.test.mjs tests/ai.test.mjs tests/desktop.test.mjs tests/i18n.test.mjs"
+  }
+}
