@@ -1,0 +1,6 @@
+/src-tauri/target/release
+node_modules
+/.build-tools
+/spec_dev.md
+/ref
+/dist
